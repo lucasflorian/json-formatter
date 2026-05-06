@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>JSON Formatter — Format and indent JSON online</title>
+  <meta name="description" content="Paste your JSON and instantly get a formatted, syntax-highlighted result. 100% local processing — no data sent to any server.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="/json-formatter/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="/json-formatter/">
+  <meta property="og:title" content="JSON Formatter — Format and indent JSON online">
+  <meta property="og:description" content="Paste your JSON and instantly get a formatted, syntax-highlighted result. 100% local processing — no data sent to any server.">
+  <meta property="og:image" content="/json-formatter/json-formatter-og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="/json-formatter/json-formatter-og-image.jpg">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <header>
+    <h1>JSON Formatter</h1>
+    <label for="input" class="sr-only">JSON input</label>
+    <input id="input" type="text" placeholder="Paste here" spellcheck="false" autocomplete="off" aria-label="JSON input" autofocus>
+  </header>
+  <main aria-label="Formatted output">
+    <div id="right">
+      <div id="output" role="region" aria-label="Formatted JSON" aria-live="polite"><span class="placeholder">Formatted JSON here</span></div>
+      <div id="buttons">
+        <button id="wrap" hidden type="button">Unwrap</button>
+        <button id="copy" hidden type="button">Copy</button>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <a href="#">© 2026 Florian LUCAS</a>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

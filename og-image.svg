@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#0f1a30"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16213e"/>
+      <stop offset="100%" stop-color="#111830"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e94560"/>
+      <stop offset="100%" stop-color="#b92040" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Subtle grid dots -->
+  <pattern id="dots" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity=".04"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+
+  <!-- Code card -->
+  <rect x="560" y="80" width="580" height="470" rx="12" fill="url(#card)" stroke="#0f3460" stroke-width="1.5"/>
+  <!-- Card top bar -->
+  <rect x="560" y="80" width="580" height="44" rx="12" fill="#0f3460" fill-opacity=".6"/>
+  <rect x="560" y="104" width="580" height="20" fill="#0f3460" fill-opacity=".6"/>
+  <!-- Traffic lights -->
+  <circle cx="596" cy="102" r="7" fill="#e94560" fill-opacity=".8"/>
+  <circle cx="622" cy="102" r="7" fill="#f8c555" fill-opacity=".8"/>
+  <circle cx="648" cy="102" r="7" fill="#2ea043" fill-opacity=".8"/>
+
+  <!-- JSON content -->
+  <text font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17">
+    <!-- Line 1 -->
+    <tspan x="592" y="166" fill="#555">{</tspan>
+
+    <!-- Line 2 -->
+    <tspan x="618" dy="30" fill="#79b8ff">"name"</tspan>
+    <tspan fill="#555">: </tspan>
+    <tspan fill="#9ecbff">"JSON Formatter"</tspan>
+    <tspan fill="#555">,</tspan>
+
+    <!-- Line 3 -->
+    <tspan x="618" dy="30" fill="#79b8ff">"version"</tspan>
+    <tspan fill="#555">: </tspan>
+    <tspan fill="#f8c555">1</tspan>
+    <tspan fill="#555">,</tspan>
+
+    <!-- Line 4 -->
+    <tspan x="618" dy="30" fill="#79b8ff">"local"</tspan>
+    <tspan fill="#555">: </tspan>
+    <tspan fill="#f97583">true</tspan>
+    <tspan fill="#555">,</tspan>
+
+    <!-- Line 5 -->
+    <tspan x="618" dy="30" fill="#79b8ff">"server"</tspan>
+    <tspan fill="#555">: </tspan>
+    <tspan fill="#b392f0">null</tspan>
+    <tspan fill="#555">,</tspan>
+
+    <!-- Line 6 -->
+    <tspan x="618" dy="30" fill="#79b8ff">"features"</tspan>
+    <tspan fill="#555">: [</tspan>
+
+    <!-- Line 7 -->
+    <tspan x="644" dy="30" fill="#9ecbff">"syntax highlight"</tspan>
+    <tspan fill="#555">,</tspan>
+
+    <!-- Line 8 -->
+    <tspan x="644" dy="30" fill="#9ecbff">"copy to clipboard"</tspan>
+    <tspan fill="#555">,</tspan>
+
+    <!-- Line 9 -->
+    <tspan x="644" dy="30" fill="#9ecbff">"line wrap"</tspan>
+
+    <!-- Line 10 -->
+    <tspan x="618" dy="30" fill="#555">],</tspan>
+
+    <!-- Line 11 -->
+    <tspan x="618" dy="30" fill="#79b8ff">"url"</tspan>
+    <tspan fill="#555">: </tspan>
+    <tspan fill="#9ecbff">"florian-lucas.fr"</tspan>
+
+    <!-- Line 12 -->
+    <tspan x="592" dy="30" fill="#555">}</tspan>
+  </text>
+
+  <!-- Left: branding -->
+  <!-- Accent bar -->
+  <rect x="60" y="200" width="180" height="4" rx="2" fill="url(#accent-line)"/>
+
+  <!-- Title -->
+  <text x="60" y="290" font-family="system-ui, sans-serif" font-size="62" font-weight="700" fill="#e0e0e0" letter-spacing="-1">JSON</text>
+  <text x="60" y="365" font-family="system-ui, sans-serif" font-size="62" font-weight="700" fill="#e94560" letter-spacing="-1">Formatter</text>
+
+  <!-- Tagline -->
+  <text x="60" y="420" font-family="system-ui, sans-serif" font-size="22" fill="#888" letter-spacing=".01em">Paste. Format. Copy.</text>
+
+  <!-- URL pill -->
+  <rect x="58" y="454" width="310" height="40" rx="20" fill="#0f3460"/>
+  <text x="213" y="479" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" fill="#79b8ff" text-anchor="middle">florian-lucas.fr/json-formatter</text>
+</svg>
